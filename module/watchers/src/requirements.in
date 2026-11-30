@@ -20,5 +20,5 @@ python-dateutil==2.9.0.post0
 requests==2.34.2
 protobuf==7.36.2
 # Minimum versions that no longer trust the compromised eMudhra (emSign) CA roots.
-certifi>=2026.10.18
+certifi>=2026.11.20
 grpcio>=1.84.1
