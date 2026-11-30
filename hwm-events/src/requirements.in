@@ -8,5 +8,5 @@ google-cloud-firestore==2.34.1
 google-cloud-gdchardwaremanagement==0.5.2
 google-cloud-pubsub==2.44.0
 # Minimum versions that no longer trust the compromised eMudhra (emSign) CA roots.
-certifi>=2026.10.18
+certifi>=2026.11.20
 grpcio>=1.84.1
