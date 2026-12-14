@@ -397,9 +397,9 @@ google-cloud-core==2.8.0 \
     --hash=sha256:365f8e4518ae81c8101b8dea5fc1c32a960badedb8b511f19db2843cbbd285d2 \
     --hash=sha256:e235b0952f7ffe7b9c71a4cf96b506d9cfb557e22557c412f0df9b7068b5d007
     # via google-cloud-firestore
-google-cloud-firestore==2.34.1 \
-    --hash=sha256:6279f049336e49181e8c1d2dbf14e9c0cfb75ddf03c70971adc88fb272cdae29 \
-    --hash=sha256:d403b12375e4f68176bb638451417330a7a66d11c9cace98f7778109b884d9ab
+google-cloud-firestore==2.34.2 \
+    --hash=sha256:22cea1fe9fbc772ab6d329be97f37e1873de9fe0dbde37732c172ca114c6e1b1 \
+    --hash=sha256:d3e0f9a17fab7265b6f3964c58a6862205b0ccfeed297495e260eff0121b4ded
     # via -r requirements.in
 google-cloud-gdchardwaremanagement==0.5.2 \
     --hash=sha256:1775386cce34d481ee5bb9c163c83230ea185940f2bdcdb92b1f9601e5e7f9de \
