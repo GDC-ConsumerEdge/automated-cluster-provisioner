@@ -383,9 +383,9 @@ google-api-core==2.44.0 \
     #   google-cloud-firestore
     #   google-cloud-gdchardwaremanagement
     #   google-cloud-pubsub
-google-auth==2.62.2 \
-    --hash=sha256:046c61a72d3a847d6df6417a7f0d5cf054e3b82bbcb54fb1e69d47880964049c \
-    --hash=sha256:e9bcdb0679b6a4369ac327c5c59f06d92f7b4cd2624e7100294c14632f55a36b
+google-auth==2.63.3 \
+    --hash=sha256:20de3285321a509e1497a5bc7e75f35f0bce0fe47f751345b1d2a929d79ea6f0 \
+    --hash=sha256:88963208be0f9c55f54dd7901cbad9c99665be28ef8876a943a8fbaa4e540a4c
     # via
     #   -r requirements.in
     #   google-api-core
